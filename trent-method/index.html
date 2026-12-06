@@ -1,0 +1,486 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Independent veteran disability evidence education and decision support"><title>The T.R.E.N.T. Method — Veteran Evidence Navigator</title><style>
+:root{--navy:#14263d;--gold:#b08b42;--paper:#f8f6f0;--ink:#17283a;--muted:#506176;--line:#d9dfe5;--white:#fff;--ok:#226b50}*{box-sizing:border-box}body{margin:0;background:var(--paper);font:16px/1.6 system-ui,-apple-system,sans-serif;color:var(--ink)}header{padding:30px max(20px,5vw);background:var(--navy);color:white;border-bottom:4px solid var(--gold)}header h1{font-family:Georgia,serif;font-size:clamp(1.7rem,4vw,2.8rem);letter-spacing:.055em;margin:0}header p{margin:4px 0;color:#e3d3ae}small,.muted{color:var(--muted)}.layout{display:grid;grid-template-columns:245px minmax(0,1fr);max-width:1500px;margin:auto}nav{padding:18px;position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto}nav button{display:block;width:100%;text-align:left;background:transparent;border:0;color:var(--navy);padding:9px 12px;border-radius:8px;font-weight:600}nav button.active{background:var(--navy);color:white}main{padding:24px;min-width:0;max-width:1100px}.notice{border-left:4px solid var(--gold);padding:12px 15px;background:#fff9e7;margin-bottom:20px;font-size:.88rem}.card{background:white;border:1px solid var(--line);border-radius:13px;padding:20px;margin:12px 0;box-shadow:0 2px 8px #14263d09}.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.tile{text-align:left;background:white;color:var(--navy);border:1px solid var(--line);padding:18px;border-radius:12px;cursor:pointer}.tile strong{display:block;font-size:1.08rem}.tile span{display:block;font-size:.87rem;color:var(--muted);margin-top:5px}h1,h2,h3{line-height:1.25}h2{font:700 1.85rem Georgia,serif;margin-top:0}h3{margin:22px 0 9px}button,input,select,textarea{font:inherit}button{cursor:pointer}button.action{background:var(--navy);color:white;border:1px solid var(--navy);border-radius:8px;padding:8px 14px;margin:5px 5px 5px 0}button.secondary{background:white;color:var(--navy);border:1px solid var(--line);border-radius:8px;padding:7px 12px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}input,select,textarea{max-width:100%;padding:8px;border:1px solid #abb7c5;border-radius:6px;background:white;color:var(--ink)}input[type=checkbox]{width:18px;height:18px}label{display:block;font-weight:600;margin:9px 0}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}.row label{margin:0;font-weight:500}.num{font:700 2.6rem Georgia,serif;color:var(--ok)}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:.92rem}th,td{text-align:left;padding:9px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#edf0f3}a{color:#20558a}textarea{width:100%;min-height:135px}footer{color:var(--muted);padding:20px;text-align:center;font-size:.85rem}.chapterlist button{margin:4px 0;width:100%;text-align:left}.result{padding:14px;background:#eef3f7;border-radius:8px;margin:12px 0}progress{width:100%;accent-color:var(--ok)}.danger{color:#9a3412}code{white-space:pre-wrap} @media(max-width:720px){.layout{display:block}nav{position:static;max-height:none;display:flex;overflow-x:auto;padding:10px;gap:6px}nav button{width:auto;white-space:nowrap}main{padding:14px}.card{padding:15px}}@media print{header,nav,.notice,footer,button,.noprint{display:none!important}.layout{display:block}main{padding:0;max-width:none}.card{border:0;box-shadow:none}body{background:white}}
+</style></head><body><header><div style="font-size:.78rem;letter-spacing:.17em;color:#e3d3ae">INDEPENDENT VETERAN EDUCATION</div><h1>THE T.R.E.N.T. METHOD</h1><p>Transforming Relevant Evidence through Nexus and Truth</p><div>Veteran Disability Evidence &amp; Entitlement System</div></header><div class="layout"><nav id="nav" aria-label="Application navigation"></nav><main><div class="notice">Educational prototype, not affiliated with VA. Verify legal and medical requirements and calculator results with official sources or an accredited representative. Do not enter names, claim numbers, medical records or sensitive information. This is not legal or medical advice.</div><section id="app"></section></main></div><footer>Truth is the foundation. Evidence is the instrument. Entitlement is the objective.</footer><script>
+
+const CHAPTERS_A = [
+  {"n":1,"slug":"longitudinal-case-reconstruction","title":"Longitudinal Case Reconstruction","summary":"An anonymized longitudinal case illustrates the distinction between service connection, evaluation and effective date.","body":["The documented case moved from an initial 50% combined evaluation to 100% permanent and total. Headaches were recognized at 0% and later evaluated at 50%; a service-connected specific phobia increased from 10% to 50%; GERD was denied and later granted at 10% as directly related to service. A Higher-Level Review subsequently corrected the headache effective date by eleven months, with associated Chapter 35 eligibility. This anonymized example omits personal identifiers and dates.","These outcomes do not establish that any particular document caused the award. The transferable practice is to reconstruct the sequence of decisions, distinguish favorable findings from disputed elements, align truthful evidence to the applicable criteria and preserve filing dates.","For an established disability, distinguish severity evidence from evidence of medical causation. For a denied disability, identify the missing element before collecting more records. An effective-date dispute requires its own chronology and legal analysis."],"evidence":["Decision letters establish outcomes; medical and lay records establish the underlying facts.","Do not treat unsigned drafts as clinician opinions or unresolved claims as successful awards."],"legal":["38 CFR 3.303 and 3.400; Part 4 rating criteria; 3.2500 continuous pursuit."],"strategy":["Build an issue-specific chronology.","Audit decisions against the record and select the appropriate review lane.","Do not infer causal success from a single case."],"table":{"caption":"Anonymized adjudicative outcomes","headers":["Issue","Earlier outcome","Later outcome"],"rows":[["Headaches","0%","50%"],["Psychiatric condition","10%","50%"],["GERD","Denied","10%"],["Combined","50%","100% P&T"],["Effective date","Later date","11 months earlier"]]},"checklist":["Separate service connection, rating and effective date","Reconcile evidence and decision dates","Identify unresolved claims"],"cites":["3.303","3.400","3.2500","part4"]},
+  {
+    n: 2, slug: "service-connection-pathways", title: "Direct, Secondary, Presumptive and Aggravation Pathways",
+    summary: "Each theory of entitlement has distinct elements. Naming the correct pathway determines what evidence is needed and what the decision must address.",
+    body: [
+      "Direct service connection generally requires three elements: a current disability, an in-service event, injury, disease or exposure, and a nexus between them (38 CFR 3.303). The nexus is usually medical; the event can often be shown by service records or competent lay evidence.",
+      "Secondary service connection, under 38 CFR 3.310, applies when a disability is proximately due to or the result of a service-connected disability, or when a non-service-connected disability is aggravated by one. Aggravation under 3.310 requires a baseline of severity and evidence of worsening beyond natural progress attributable to the service-connected condition.",
+      "Presumptive service connection relieves the claimant of proving nexus when statutory and regulatory criteria are met — for example, qualifying service, a listed condition and manifestation within a specified period. The specific presumptions live in 38 CFR Part 3 and change over time with legislation; always verify the current text on eCFR and VA.gov.",
+      "Aggravation of a pre-existing condition by service is a different inquiry with its own presumption of soundness considerations. Because these rules are technical, a representative should review any aggravation theory.",
+      "A claim may be supported by more than one theory. Raising alternative theories is legitimate; fabricating facts to fit a theory is not."
+    ],
+    evidence: ["Current diagnosis from a qualified clinician", "Service treatment and personnel records", "Records of the service-connected primary condition (for secondary)", "Baseline and worsening evidence (for aggravation)", "Service and exposure documentation (for presumptive)"],
+    legal: ["Direct: 38 CFR 3.303.", "Secondary and aggravation by SC disability: 38 CFR 3.310.", "Presumptions: 38 CFR Part 3 (verify current sections).", "Duty to assist may require an examination when criteria are met: 38 CFR 3.159."],
+    strategy: ["Write a one-line theory statement for each claimed condition.", "Map each element to at least one exhibit.", "Ask the clinician to address the theory that fits the facts, not the one that seems easiest.", "Keep presumptive analysis separate from nexus analysis."],
+    table: { caption: "Elements by pathway", headers: ["Pathway", "Current disability", "In-service element", "Link", "Authority"], rows: [
+      ["Direct", "Required", "Event, injury, disease or exposure", "Medical nexus", "3.303"],
+      ["Secondary (causation)", "Required", "Existing SC disability", "Proximately due to SC disability", "3.310"],
+      ["Secondary (aggravation)", "Required", "Existing SC disability", "Worsening beyond natural progress, with baseline", "3.310"],
+      ["Presumptive", "Listed condition", "Qualifying service/exposure", "Presumed if criteria met", "Part 3"],
+    ] },
+    checklist: ["Pathway named for each condition", "Elements mapped to exhibits", "Alternative theories identified honestly", "Presumptive criteria verified on current eCFR text"],
+    cites: ["3.303", "3.310", "3.159", "part3"],
+  },
+  {
+    n: 3, slug: "condition-specific-examples", title: "Condition-Specific Evidence Examples",
+    summary: "How evidence typically aligns with criteria for migraines, psychiatric diagnoses, GERD, obstructive sleep apnea, DVT/PE and orthopedic conditions. These are unresolved teaching examples, not grants or predictions.",
+    body: [
+      "Migraines. The neurological schedule in 38 CFR 4.124a evaluates migraine by frequency of prostrating attacks and, at the highest level, severe economic inadaptability. A contemporaneous log noting date, duration, whether the person had to lie down, medication and missed activity — kept honestly, including good days — gives the adjudicator something to measure. A log is lay evidence; it does not diagnose.",
+      "Psychiatric diagnoses. Diagnosis is a clinical act. Under 38 CFR 4.126 and 4.130, evaluation turns on occupational and social impairment shown across all evidence. Treatment notes over time often carry more weight than any single examination. Never seek a particular diagnosis because it is thought to rate higher; the clinician alone diagnoses.",
+      "GERD. Claims often proceed on a secondary theory — for example, alleged medication effects from a service-connected condition. Such a theory requires a clinician who has reviewed the record to explain the mechanism and address competing causes such as diet, weight or other medications. The applicable digestive diagnostic code should be read in its current form on eCFR.",
+      "Obstructive sleep apnea. OSA claims are frequently contested on nexus. A sleep study establishes diagnosis; it does not establish cause. Secondary theories require reasoned medical opinion that addresses known risk factors. Treat any unsupported causal claim with skepticism.",
+      "DVT/PE. These are often discrete medical events with records in service or after. Documentation of the event, residuals, ongoing anticoagulation and functional effects matters. Residuals and the original event should not be double counted (pyramiding, 38 CFR 4.14).",
+      "Orthopedics. Range of motion, painful motion, flare-ups, repetitive use and functional loss are typical examination elements. Paired extremities may implicate the bilateral factor (38 CFR 4.26). Measurements should be taken by the examiner, not supplied by the claimant."
+    ],
+    evidence: ["Diagnosis and clinical findings per condition", "Frequency and duration logs for episodic conditions", "Functional impact evidence (work, daily activity)", "Records addressing competing causes"],
+    legal: ["Migraine criteria: 38 CFR 4.124a.", "Mental disorders: 38 CFR 4.126, 4.130.", "Pyramiding prohibition: 38 CFR 4.14.", "Bilateral factor: 38 CFR 4.26.", "Secondary theories: 38 CFR 3.310."],
+    strategy: ["Match evidence to the exact words of the current criteria.", "Record bad and good days alike.", "Let clinicians choose diagnoses and measurements.", "Flag overlapping symptoms early to avoid pyramiding."],
+    table: { caption: "Unresolved teaching examples — what is typically contested", headers: ["Condition", "Commonly contested element", "Evidence that addresses it", "Caution"], rows: [
+      ["Migraines", "Frequency of prostrating attacks", "Contemporaneous log; treatment notes", "Log must be truthful and complete"],
+      ["Psychiatric", "Degree of occupational/social impairment", "Longitudinal treatment notes; lay observation", "No diagnosis shopping"],
+      ["GERD", "Nexus (secondary)", "Reasoned clinician opinion with competing causes", "No pre-written opinions"],
+      ["OSA", "Nexus", "Opinion addressing risk factors", "Diagnosis is not causation"],
+      ["DVT/PE", "Residuals and rating", "Event records, ongoing treatment", "Avoid pyramiding"],
+      ["Orthopedic", "Functional loss and flare-ups", "Examiner measurements; lay flare-up description", "Bilateral factor needs both sides compensable"],
+    ] },
+    checklist: ["Criteria text pulled from current eCFR", "Episodic logs honest and contemporaneous", "Competing causes listed for clinician review", "Overlap/pyramiding check performed"],
+    cites: ["4.124a", "4.126", "4.130", "4.14", "4.26", "3.310"],
+  },
+  {
+    n: 4, slug: "nexus-quality", title: "Nexus Quality and Competing Etiologies",
+    summary: "A nexus opinion's probative value rests on accurate facts, reasoned rationale and honest engagement with alternative causes — not on its conclusion alone.",
+    body: [
+      "Adjudicators weigh medical opinions by the reasoning that connects facts to conclusions. A one-sentence conclusion without rationale tends to carry little weight, whichever way it points. A well-reasoned opinion identifies the records reviewed, states the relevant facts accurately, explains the medical principles and applies them to this person.",
+      "Competing etiologies are other plausible causes: age, genetics, post-service injury, lifestyle factors or other conditions. An opinion that ignores them invites a contrary opinion that does not. An opinion that weighs them and explains why the service-related cause is at least as likely as not is more persuasive.",
+      "The phrase 'at least as likely as not' reflects the benefit-of-the-doubt standard in 38 CFR 3.102 — a 50% or greater probability. 'Could be', 'may be possible' or 'cannot rule out' generally signal speculation, which the benefit of the doubt does not cover.",
+      "Ethically, the clinician independently evaluates, forms an opinion and signs it. Claimants and representatives may provide a neutral evidence packet and the question to be answered; they must not draft the conclusion or pressure the outcome."
+    ],
+    evidence: ["List of records the clinician reviewed", "Accurate statement of in-service facts", "Medical reasoning, ideally with literature", "Discussion of alternative causes"],
+    legal: ["Reasonable doubt standard: 38 CFR 3.102.", "Duty to assist may require adequate opinions: 38 CFR 3.159."],
+    strategy: ["Use the Nexus Audit tool before submitting any opinion.", "Provide a neutral packet cover note, never a draft opinion.", "If an opinion is speculative, seek clarification rather than relabeling it."],
+    table: { caption: "Opinion quality signals", headers: ["Signal", "Stronger", "Weaker"], rows: [
+      ["Records reviewed", "Specific and listed", "Unstated"],
+      ["Facts", "Accurate and consistent with record", "Inaccurate or assumed"],
+      ["Rationale", "Explains mechanism for this person", "Conclusion only"],
+      ["Competing causes", "Identified and weighed", "Ignored"],
+      ["Probability language", "At least as likely as not (50% or more)", "Possible, cannot rule out"],
+    ] },
+    checklist: ["Records reviewed are listed", "Facts match the record", "Rationale explains mechanism", "Alternative causes addressed", "Probability standard stated", "Clinician signed independently"],
+    cites: ["3.102", "3.159", "3.310"],
+  },
+  {
+    n: 5, slug: "lay-evidence", title: "Lay Evidence",
+    summary: "Veterans and witnesses are competent to describe what they personally observed. Specific, first-hand, consistent statements strengthen a record; embellishment destroys credibility.",
+    body: [
+      "Lay evidence covers events, symptoms and observations a person can perceive: a fall during training, nightly snoring and pauses in breathing seen by a spouse, frequency of headaches that require lying down, avoidance behavior. Lay witnesses generally cannot diagnose complex conditions or opine on medical causation.",
+      "Credibility turns on specificity, consistency with other evidence, first-hand knowledge and plausibility. A witness should explain how they know what they say — how often they saw it, over what period, and in what setting.",
+      "Statements may be submitted on VA Form 21-10210 (Lay/Witness Statement) or VA Form 21-4138 (Statement in Support of Claim). Statements related to in-service traumatic events for mental health claims may involve VA Form 21-0781.",
+      "Never ask a witness to state something they did not observe. A small number of accurate, specific statements is worth more than many generic ones."
+    ],
+    evidence: ["Witness relationship and basis of knowledge", "Time period and frequency of observations", "Concrete examples", "Consistency with records"],
+    legal: ["Lay statements are evidence VA must consider; competence is limited to observable matters.", "Forms: 21-10210, 21-4138, 21-0781 (verify current versions)."],
+    strategy: ["Use the Buddy Statement Audit before submission.", "Prefer the witness's own words.", "Do not script identical statements across witnesses."],
+    table: { caption: "Lay statement quality", headers: ["Element", "Example of good practice"], rows: [
+      ["Basis of knowledge", "Shared quarters during the stated period"],
+      ["Specificity", "Describes a particular observed episode and its effect"],
+      ["Frequency", "States approximately how often, over what span"],
+      ["Limits", "Avoids diagnosis or causation"],
+      ["Attestation", "Signed by the witness, acknowledging truthfulness"],
+    ] },
+    checklist: ["First-hand only", "Time period stated", "Frequency stated", "No diagnosis or causation claims", "Signed by witness", "Consistent with other evidence"],
+    cites: ["f10210", "f4138", "f0781"],
+  },
+  {
+    n: 6, slug: "cp-exam-audit", title: "C&P Examination Audit",
+    summary: "Compare what was reported, what the DBQ narrative says, what objective findings show and what the decision relied on. Discrepancies are leads to verify, not accusations.",
+    body: [
+      "A Compensation and Pension examination generates a DBQ and sometimes a medical opinion. Errors occur: history recorded inaccurately, findings inconsistent with the narrative, an opinion that does not answer the question asked, or a decision that cites findings not in the report.",
+      "The audit has four columns: what the veteran reported, what the narrative records, what the objective findings show, and what the decision states. Each discrepancy is logged with an evidence reference (the report page or section) and a proposed next step.",
+      "A copy of the examination may be requested, and the claims file can be requested through VA Form 20-10206. Duty-to-assist errors in an examination may be raised in higher-level review; new contrary evidence goes in a supplemental claim.",
+      "Approach discrepancies with humility. Examiners may record information differently or rely on records not yet reviewed. Precise, polite, referenced notes are more effective than characterizations."
+    ],
+    evidence: ["The full examination report and DBQ", "Decision letter and rationale", "Prior records the examiner should have reviewed"],
+    legal: ["Duty to assist, including adequate examinations: 38 CFR 3.159.", "Mental disorder evaluation on all evidence: 38 CFR 4.126."],
+    strategy: ["Use the C&P Discrepancy Auditor to log each item.", "Classify each discrepancy: factual, clinical, legal application.", "Choose a lane based on whether new evidence is needed."],
+    table: { caption: "Discrepancy types", headers: ["Type", "Example", "Typical path"], rows: [
+      ["History", "Onset date recorded differently than reported", "Lay statement; supplemental claim"],
+      ["Internal", "Narrative inconsistent with findings", "Higher-level review"],
+      ["Question", "Opinion answers a different theory", "Higher-level review (duty to assist)"],
+      ["Decision", "Decision cites a finding not in the report", "Higher-level review"],
+    ] },
+    checklist: ["Report obtained", "Four-column comparison complete", "Each discrepancy referenced to page/section", "Lane chosen by evidence need"],
+    cites: ["3.159", "4.126", "f10206", "f0996", "f0995"],
+  },
+  {
+    n: 7, slug: "decision-decomposition", title: "Decision Decomposition and Favorable Findings",
+    summary: "Break each decision into issues, findings, evidence relied upon and reasons. Favorable findings are assets to preserve.",
+    body: [
+      "Decision letters contain the issues decided, the evidence considered, the reasons and often a list of favorable findings. Decomposition means extracting each into a structured table so nothing is overlooked.",
+      "Under 38 CFR 3.104(c), favorable findings are binding on later adjudicators unless rebutted by evidence identifying clear and unmistakable error. If a decision found a current diagnosis but denied for nexus, the next submission should target nexus, not re-prove the diagnosis.",
+      "Separate the three questions on every issue: Was service connection granted? What rating was assigned, and under which code? What effective date was set? Each may be correct while another is wrong.",
+      "Use the Decision Audit template to produce a structured record of each decision."
+    ],
+    evidence: ["Decision letter", "Rating code sheet", "List of evidence considered"],
+    legal: ["Favorable findings: 38 CFR 3.104(c).", "Effective dates: 38 CFR 3.400."],
+    strategy: ["Quote favorable findings verbatim.", "Identify the single element that caused the denial.", "Target only that element."],
+    table: { caption: "Decomposition worksheet", headers: ["Column", "What to capture"], rows: [
+      ["Issue", "Condition and theory"], ["Outcome", "Granted / denied / rating / date"], ["Favorable findings", "Exact language"], ["Reason for denial", "Missing element"], ["Evidence relied on", "Listed exhibits"], ["Next step", "Lane and evidence needed"],
+    ] },
+    checklist: ["All issues listed", "SC, rating and effective date separated", "Favorable findings quoted", "Missing element named", "Next step identified"],
+    cites: ["3.104", "3.400"],
+  },
+  {
+    n: 8, slug: "ama-review-options", title: "AMA Review Options",
+    summary: "Supplemental claim, higher-level review and Board appeal serve different purposes. Choose by what the record needs, not by habit.",
+    body: [
+      "Under the modernized review system (38 CFR 3.2500), a claimant generally may choose one lane for an issue at a time. The supplemental claim (VA Form 20-0995) requires new and relevant evidence (38 CFR 3.2501). Higher-level review (VA Form 20-0996) is a fresh look at the same record by a more senior adjudicator, without new evidence, and is not available for a prior higher-level review decision on the same issue (38 CFR 3.2601). A Board appeal (VA Form 10182) goes to a Veterans Law Judge on one of three dockets.",
+      "Timing matters for effective dates. A review request filed within one year of the decision (for supplemental claims and higher-level review) or within the Board appeal period generally preserves continuous pursuit. After a Board decision, options typically include a supplemental claim or an appeal to the U.S. Court of Appeals for Veterans Claims.",
+      "There is no universally best lane. Use the Appeal Navigator to see which lanes are available given your circumstances, then verify with a representative."
+    ],
+    evidence: ["Decision date and notice date", "Whether new and relevant evidence exists", "Nature of the error (evidence gap vs. misapplication)"],
+    legal: ["Review system: 38 CFR 3.2500.", "Supplemental claims: 38 CFR 3.2501.", "Higher-level review: 38 CFR 3.2601."],
+    strategy: ["Evidence gap → supplemental claim.", "Clear error on existing record → higher-level review.", "Need for a judge or hearing → Board appeal.", "Calendar every deadline the day a decision arrives."],
+    table: { caption: "Lane comparison", headers: ["Lane", "Form", "New evidence", "Reviewer"], rows: [
+      ["Supplemental claim", "20-0995", "Required (new and relevant)", "VA adjudicator"],
+      ["Higher-level review", "20-0996", "Not considered", "Senior adjudicator"],
+      ["Board — Direct", "10182", "No", "Veterans Law Judge"],
+      ["Board — Evidence", "10182", "Within 90 days", "Veterans Law Judge"],
+      ["Board — Hearing", "10182", "At hearing and 90 days after", "Veterans Law Judge"],
+    ] },
+    checklist: ["Decision date recorded", "Deadline computed and verified", "Evidence need assessed", "Lane chosen and form verified on VA.gov"],
+    cites: ["3.2500", "3.2501", "3.2601", "f0995", "f0996", "f10182", "va-reviews"],
+  },
+  {
+    n: 9, slug: "effective-dates", title: "Effective Dates and Continuous Pursuit",
+    summary: "Effective-date errors are common and valuable to find. Reconstruct the filing chronology and test it against 38 CFR 3.400 and 3.2500.",
+    body: [
+      "The general rule in 38 CFR 3.400 is that the effective date is the date of receipt of the claim or the date entitlement arose, whichever is later, subject to many specific rules. An intent to file (VA Form 21-0966) may establish an earlier date of receipt if a complete claim follows within the required period.",
+      "Continuous pursuit under 38 CFR 3.2500 means that if a claimant timely files a review request after each decision, the original date of claim may be preserved. A break in the chain may move the potential effective date forward.",
+      "Payment generally begins on the first day of the month following the month in which the award became effective. The Retro Pay calculator in this app models that difference using amounts you enter; it does not know actual pay tables, offsets or dependency changes.",
+      "In the teaching example, a chronology showing an unbroken chain of timely filings supported an 11-month correction. That is one case, not a forecast."
+    ],
+    evidence: ["Date stamps or confirmations for every filing", "Intent to file confirmation", "Decision notice dates"],
+    legal: ["General effective dates: 38 CFR 3.400.", "Continuous pursuit: 38 CFR 3.2500.", "Intent to file: VA Form 21-0966."],
+    strategy: ["Build a filing chronology table.", "Check each gap against the one-year window.", "Raise an effective-date issue separately from rating issues."],
+    table: { caption: "Chronology table", headers: ["Date", "Event", "Proof", "Within window?"], rows: [
+      ["Day 0", "Intent to file", "Confirmation", "Starts period"], ["Within period", "Claim filed", "Submission receipt", "Yes/No"], ["Decision", "Notice received", "Letter", "Starts one year"], ["≤ 1 year", "Review request", "Receipt", "Yes/No"],
+    ] },
+    checklist: ["Every filing has proof of receipt", "Intent to file located", "Gaps measured", "Effective-date issue stated separately"],
+    cites: ["3.400", "3.2500", "f0966"],
+  },
+  {
+    n: 10, slug: "evidence-to-entitlement-framework", title: "The Nine-Step Evidence-to-Entitlement Framework and DMAIC",
+    summary: "A repeatable workflow from intake to post-decision review, controlled with a Define-Measure-Analyze-Improve-Control loop.",
+    body: [
+      "The nine steps are: (1) Define the issue and theory; (2) Reconstruct the timeline; (3) Decompose prior decisions; (4) Inventory evidence; (5) Map evidence to legal elements and rating criteria; (6) Identify gaps; (7) Obtain evidence ethically; (8) Assemble an indexed submission; (9) Audit the decision and choose the next step.",
+      "DMAIC adapts a quality-improvement cycle: Define the question, Measure readiness with the audit tool, Analyze gaps and discrepancies, Improve by acquiring missing evidence, and Control by maintaining the exhibit index and deadline calendar.",
+      "This framework is a workflow aid. It has not been validated empirically, and following it does not ensure any outcome."
+    ],
+    evidence: ["Outputs of each step stored as labeled, nonidentifying entries", "Readiness audit result", "Exhibit index"],
+    legal: ["Legal elements come from Part 3; rating criteria from Part 4."],
+    strategy: ["Do not skip step 2 or 3.", "Repeat the readiness audit after each new exhibit.", "Use the Progress Tracker to record each step."],
+    table: { caption: "Nine steps and DMAIC phase", headers: ["Step", "Action", "DMAIC", "Tool in this app"], rows: [
+      ["1", "Define issue and theory", "Define", "Progress Tracker"], ["2", "Reconstruct timeline", "Define", "Deadline Manager"], ["3", "Decompose decisions", "Measure", "Decision Audit template"], ["4", "Inventory evidence", "Measure", "Evidence Manager"], ["5", "Map to elements", "Analyze", "Readiness Audit"], ["6", "Identify gaps", "Analyze", "Nexus/Buddy Audit"], ["7", "Obtain evidence ethically", "Improve", "Templates"], ["8", "Assemble indexed submission", "Improve", "Evidence Manager export"], ["9", "Audit decision, choose lane", "Control", "Appeal Navigator"],
+    ] },
+    checklist: ["All nine steps logged", "Readiness re-audited", "Index maintained", "Deadlines controlled"],
+    cites: ["part3", "part4"],
+  },
+];
+
+const CHAPTERS_B = [
+  {
+    n: 11, slug: "evidence-governance", title: "Evidence Governance and the Exhibit Index",
+    summary: "Every exhibit should be traceable: what it is, where it came from, its date, its pages and the element it supports.",
+    body: [
+      "Evidence governance is the discipline of knowing exactly what has been submitted, when, and why. An exhibit index assigns each item a number, a neutral description, its source, date, page count and the legal element or rating criterion it supports.",
+      "Governance also means integrity: original documents are not altered, highlights are disclosed as added, and excerpts are labeled as excerpts. Anything that could be mistaken for a medical record must actually be one.",
+      "In this app, the Evidence Manager stores only nonidentifying labels in your browser. Do not enter names, numbers, dates of birth or medical details. Browser storage is not secure medical record storage."
+    ],
+    evidence: ["Exhibit number, description, source, date, pages", "Element supported", "Submission date and method"],
+    legal: ["VA must consider evidence of record; clear organization helps it be found. Duty to assist: 38 CFR 3.159."],
+    strategy: ["Number exhibits consistently across submissions.", "Cite exhibit numbers in every statement and argument.", "Export the index before each submission."],
+    table: { caption: "Exhibit index columns", headers: ["Column", "Example (nonidentifying)"], rows: [
+      ["No.", "E-07"], ["Description", "Headache log, 6 months"], ["Source", "Claimant"], ["Date range", "Label only, e.g. Period A"], ["Pages", "12"], ["Supports", "Rating — attack frequency"], ["Status", "Submitted"],
+    ] },
+    checklist: ["Every exhibit numbered", "No alterations to originals", "Element mapping complete", "Index exported and kept off shared devices"],
+    cites: ["3.159"],
+  },
+  {
+    n: 12, slug: "representative-communications", title: "Representative Communications",
+    summary: "Clear, concise, documented communication with an accredited representative keeps the case aligned and deadlines visible.",
+    body: [
+      "Accredited representatives — Veterans Service Organization officers, accredited agents and attorneys — can review strategy, filings and deadlines. Communications should be brief, structured and dated, with one request per message where possible.",
+      "A good status message states the issue, the current lane, the next deadline, what was sent and what decision or action is requested. It avoids emotional characterizations and does not ask the representative to guarantee an outcome.",
+      "The Representative Status Email template in this app produces a structured message that you edit before sending yourself. This app never sends anything."
+    ],
+    evidence: ["Copies of all messages and replies", "Confirmation of filings made by the representative"],
+    legal: ["Only accredited individuals may assist with preparation, presentation and prosecution of claims for VA benefits; verify accreditation through VA's official accreditation search."],
+    strategy: ["One issue per thread.", "Always include the next deadline.", "Ask for written confirmation of any filing."],
+    table: { caption: "Status message structure", headers: ["Section", "Content"], rows: [["Issue", "Condition label and theory"], ["Lane", "Current review lane"], ["Deadline", "Next date and how computed"], ["Sent", "Exhibits by number"], ["Request", "One specific question"]] },
+    checklist: ["Issue stated", "Deadline stated", "Exhibits referenced", "Single clear request", "Copy saved"],
+    cites: ["va-disability"],
+  },
+  {
+    n: 13, slug: "combined-ratings-pyramiding", title: "VA Combined Ratings and Pyramiding",
+    summary: "Ratings are combined, not added, under 38 CFR 4.25; the bilateral factor may apply under 4.26; the same manifestation cannot be rated twice under 4.14.",
+    body: [
+      "VA combines ratings by treating each successive rating as a percentage of the remaining efficiency. Ratings are ordered from highest to lowest; the combined value is converted to the nearest number divisible by 10, with values ending in 5 adjusted upward. Two 50% ratings combine to 75, which becomes 80.",
+      "The bilateral factor in 38 CFR 4.26 applies when compensable disabilities affect both arms, both legs, or paired skeletal muscles. Those ratings are combined first, 10% of that combined value is added, and the result is combined with other ratings. The more favorable result is used. Complex bilateral cases should be verified against the official table and by a representative.",
+      "Pyramiding (38 CFR 4.14) prohibits rating the same disability or manifestation under different diagnoses. Separate ratings can be appropriate where manifestations are distinct; the analysis is fact-specific.",
+      "The calculator in this app is illustrative. It rounds intermediate values to whole numbers, which closely mirrors the official table but should always be checked against it."
+    ],
+    evidence: ["Rating code sheet listing each rating and code"],
+    legal: ["Combined ratings: 38 CFR 4.25.", "Bilateral factor: 38 CFR 4.26.", "Pyramiding: 38 CFR 4.14."],
+    strategy: ["Use the calculator trace to understand, not to predict.", "Check overlapping symptoms for pyramiding before claiming.", "Verify bilateral grouping with a representative."],
+    table: { caption: "Worked examples (illustrative)", headers: ["Ratings", "Combined", "Final"], rows: [["50, 50", "75", "80"], ["60, 40", "76", "80"], ["90, 50", "95", "100"], ["10 L, 10 R (bilateral)", "19 + 1.9 = 20.9 → 21", "Combined with remaining"]] },
+    checklist: ["Ratings listed highest first", "Bilateral eligibility checked (both sides compensable)", "Pyramiding reviewed", "Result verified on official table"],
+    cites: ["4.25", "4.26", "4.14", "va-ratings"],
+  },
+  {
+    n: 14, slug: "failure-modes", title: "Qualitative Failure Modes",
+    summary: "Recurring patterns that weaken claims, observed qualitatively. These are hypotheses for attention, not measured frequencies.",
+    body: [
+      "Failure modes are ways a claim can fall short regardless of merit. They include missing the actual element that caused a denial, relying on conclusory opinions, submitting unindexed volumes of records, missing deadlines and conflating rating with service connection.",
+      "Each failure mode has a control: a checklist item, a tool or a habit. The point is not to blame but to make errors less likely next time.",
+      "These failure modes were identified qualitatively from method development, not from a systematic study; their frequency is unknown."
+    ],
+    evidence: ["Decision rationale identifying the missing element"],
+    legal: ["Relevant authorities vary by failure mode; see linked chapters."],
+    strategy: ["Run the readiness audit before each submission.", "Read the denial reason twice before acting."],
+    table: { caption: "Failure modes and controls", headers: ["Failure mode", "Effect", "Control"], rows: [
+      ["Wrong element targeted", "Same denial repeats", "Decision decomposition (Ch. 7)"],
+      ["Conclusory nexus", "Low probative weight", "Nexus audit (Ch. 4)"],
+      ["Generic lay statements", "Low credibility", "Buddy audit (Ch. 5)"],
+      ["Unindexed records", "Evidence overlooked", "Exhibit index (Ch. 11)"],
+      ["Missed deadline", "Lost effective date", "Deadline manager (Ch. 9)"],
+      ["SC vs rating confusion", "Misdirected argument", "Issue separation (Ch. 7)"],
+      ["Overstatement", "Credibility loss", "Ethics (Ch. 18)"],
+    ] },
+    checklist: ["Each failure mode reviewed", "Controls in place"],
+    cites: ["3.104", "3.102"],
+  },
+  {
+    n: 15, slug: "readiness-audit", title: "Claim Readiness Audit",
+    summary: "A weighted, eleven-item audit normalized to applicable items, with hard stops for missing required elements. It measures completeness, not likelihood of success.",
+    body: [
+      "The audit weights eleven items totaling 100: current diagnosis (10), theory of entitlement (5), in-service element (12), nexus (18), lay evidence (10), effective-date protection (5), severity mapping (15), treatment continuity (5), competing etiologies (5), exhibit index (10), forms (5).",
+      "Items may be marked complete, missing or not applicable. The score is the weight of complete items divided by the weight of applicable items. Diagnosis, in-service element and nexus are required; if any is missing, the audit shows a hard stop regardless of score.",
+      "A high score means the file is organized and complete against this checklist. It does not predict a grant, rating or effective date."
+    ],
+    evidence: ["Each item supported by an exhibit number"],
+    legal: ["Elements derive from 38 CFR 3.303, 3.310 and Part 4 criteria."],
+    strategy: ["Mark N/A only with a reason (e.g., presumption replaces nexus).", "Re-run after each change.", "Copy the audit into your notes for your representative."],
+    table: { caption: "Weights", headers: ["Item", "Weight", "Required"], rows: [["Diagnosis", "10", "Yes"], ["Theory", "5", "No"], ["In-service element", "12", "Yes"], ["Nexus", "18", "Yes"], ["Lay evidence", "10", "No"], ["Effective-date protection", "5", "No"], ["Severity mapping", "15", "No"], ["Treatment continuity", "5", "No"], ["Competing etiologies", "5", "No"], ["Exhibit index", "10", "No"], ["Forms", "5", "No"]] },
+    checklist: ["Audit run", "Hard stops cleared", "N/A reasons documented"],
+    cites: ["3.303", "3.310", "part4"],
+  },
+  {
+    n: 16, slug: "operational-playbook", title: "Operational Playbook",
+    summary: "A week-by-week operating rhythm for managing a claim: intake, evidence, submission, waiting, decision response.",
+    body: [
+      "Operations turn method into habit. On the day a decision arrives: record the date, compute deadlines, decompose the decision and update the tracker. Within two weeks: identify the missing element and the lane. Within the following month: request evidence, including records through VA Form 20-10206 if needed.",
+      "During waiting periods, keep logs current, respond to VA requests promptly and confirm examination appointments. Before any submission, run the readiness audit, export the exhibit index and keep a copy of everything sent.",
+      "This playbook is a suggestion. Adjust timelines to the actual deadlines in your decision notice."
+    ],
+    evidence: ["Tracker entries for each phase"],
+    legal: ["Respond to VA notices within stated periods (38 CFR 3.159 notice duties)."],
+    strategy: ["Weekly 20-minute review of tracker and deadlines.", "Never let a deadline go unverified."],
+    table: { caption: "Playbook", headers: ["When", "Action", "Tool"], rows: [["Day 0", "Log decision, compute deadline", "Deadline Manager"], ["Week 1–2", "Decompose decision", "Decision Audit template"], ["Week 2–4", "Choose lane", "Appeal Navigator"], ["Month 1–3", "Gather evidence", "Evidence Manager, Templates"], ["Before submit", "Readiness audit, index export", "Readiness Audit"], ["After submit", "Confirm receipt", "Progress Tracker"]] },
+    checklist: ["Decision logged day 0", "Deadline verified", "Lane chosen", "Submission confirmed"],
+    cites: ["3.159", "f10206"],
+  },
+  {
+    n: 17, slug: "critical-assessment", title: "Critical Assessment",
+    summary: "An honest appraisal of the methodology's strengths and weaknesses.",
+    body: [
+      "Strengths: the method imposes structure, separates legal questions, protects deadlines and encourages ethical evidence practices. It makes reasoning visible to representatives.",
+      "Weaknesses: it is derived from a single case, untested across populations, and could create false confidence. Checklists can encourage volume over relevance. Weighted scores may be mistaken for probabilities. The method does not substitute for accredited representation or clinical judgment.",
+      "Alternative explanations for outcomes in the teaching example include adjudicator variation, policy changes, clinician quality and chance. None can be excluded from one case."
+    ],
+    evidence: ["Not applicable — this chapter is an appraisal."],
+    legal: ["No legal effect."],
+    strategy: ["Use the method as a checklist, not a promise.", "Seek independent review of strategy."],
+    table: { caption: "Appraisal", headers: ["Dimension", "Assessment"], rows: [["Internal validity", "Unknown; single case"], ["External validity", "Unknown"], ["Reliability", "Untested"], ["Usefulness as workflow", "Plausible, unproven"]] },
+    checklist: ["Limitations acknowledged in any communication about the method"],
+    cites: [],
+  },
+  {
+    n: 18, slug: "ethics", title: "Ethics and Integrity",
+    summary: "Truth is the foundation. No diagnosis shopping, no symptom exaggeration, no fabricated or altered evidence. Clinicians independently evaluate and sign.",
+    body: [
+      "The integrity of a claim is its most valuable asset. Statements to VA are made under penalty of law. Exaggerating symptoms, coaching witnesses, seeking diagnoses because they are believed to rate higher, or presenting drafted opinions for signature undermines credibility and can carry serious consequences.",
+      "Legitimate advocacy includes organizing accurate evidence, asking clinicians clear neutral questions, documenting honest symptoms including good days, and raising every legally supported theory.",
+      "Privacy is part of ethics. This app collects nothing, sends nothing and stores only the nonidentifying labels you choose in your own browser."
+    ],
+    evidence: ["Truthful, complete, unaltered evidence only"],
+    legal: ["False statements to the government carry legal penalties; consult a representative about obligations."],
+    strategy: ["When in doubt, disclose.", "Let clinicians decide diagnosis, measurement and opinion."],
+    table: { caption: "Permitted vs prohibited", headers: ["Permitted", "Prohibited"], rows: [["Neutral evidence packet to clinician", "Pre-written opinion for signature"], ["Honest symptom log", "Exaggerated or selective log"], ["Witness describes own observations", "Scripted identical statements"], ["Multiple supported theories", "Invented facts to fit a theory"], ["Seeking care for real symptoms", "Diagnosis shopping"]] },
+    checklist: ["All statements truthful", "No altered documents", "Clinician independence preserved", "Witnesses unscripted"],
+    cites: [],
+  },
+  {
+    n: 19, slug: "research-hypotheses", title: "Proposed Empirical Research Hypotheses and Administrative Burden",
+    summary: "Testable hypotheses that would be needed before any claim of effectiveness, plus the burden this kind of process places on veterans.",
+    body: [
+      "Because the methodology is derived from one case, effectiveness is unknown. The following are proposed hypotheses only; none has been tested. A credible study would need a defined population, pre-registered outcomes, comparison groups, adjustment for representation and condition mix, and ethical review.",
+      "Administrative burden matters. Logs, audits and indexes take time and can be distressing, especially for psychiatric claims. Any evaluation should measure burden and well-being alongside outcomes, and the method should be scaled to what a person can sustain."
+    ],
+    evidence: ["None yet — hypotheses only."],
+    legal: ["No legal effect."],
+    strategy: ["Do not cite these hypotheses as findings."],
+    table: { caption: "Proposed hypotheses (untested)", headers: ["ID", "Hypothesis", "Possible measure"], rows: [
+      ["H1", "Indexed submissions reduce remands for overlooked evidence", "Remand reasons"],
+      ["H2", "Nexus opinions meeting audit criteria receive more probative weight", "Decision rationale coding"],
+      ["H3", "Deadline tracking reduces lapses in continuous pursuit", "Timely filing rate"],
+      ["H4", "Structured lay statements are cited more often in favorable findings", "Citation counts"],
+      ["H5", "Process burden is associated with drop-out", "Time spent, self-reported burden"],
+    ] },
+    checklist: ["Hypotheses labeled untested", "Burden considered"],
+    cites: [],
+  },
+  {
+    n: 20, slug: "references-forms", title: "Authoritative References and Official Forms",
+    summary: "Official sources for every legal statement in this app. Always verify current text on eCFR and VA.gov.",
+    body: [
+      "This chapter lists the regulations and VA forms referenced throughout. Regulations change; forms are revised. The links below point to official sources: the electronic Code of Federal Regulations and VA.gov. This app does not reproduce regulatory text and is not affiliated with VA.",
+      "See the Regulatory Library for searchable summaries and links."
+    ],
+    evidence: ["Official text retrieved on the date of reliance"],
+    legal: ["38 CFR Parts 3 and 4 as currently published."],
+    strategy: ["Record the date you checked each source."],
+    table: { caption: "Key forms", headers: ["Form", "Purpose"], rows: [["21-526EZ", "Disability compensation claim"], ["21-0966", "Intent to file"], ["21-10210", "Lay/witness statement"], ["21-4138", "Statement in support of claim"], ["21-0781", "In-service traumatic event statement (mental health)"], ["20-0995", "Supplemental claim"], ["20-0996", "Higher-level review"], ["10182", "Board appeal"], ["20-10206", "FOIA/Privacy Act records request"]] },
+    checklist: ["Source verified current", "Form version verified"],
+    cites: ["part3", "part4", "va-disability", "va-reviews", "va-ratings", "f526", "f0966", "f10210", "f4138", "f0781", "f0995", "f0996", "f10182", "f10206"],
+  },
+  {
+    n: 21, slug: "limitations", title: "Limitations",
+    summary: "Single-case methodology is not validated or predictive. This is an educational prototype, not legal or medical advice.",
+    body: [
+      "The T.R.E.N.T. Method is derived from one anonymous teaching example. Single-case methodology cannot establish causation, generalizability or predictive value. Outcomes depend on individual facts, adjudicator judgment, changing law and many other factors.",
+      "Calculators illustrate published formulas and user-entered values; they may differ from official results. Deadline computations flag but cannot resolve weekends, holidays or individualized circumstances. Review navigator output describes availability under general rules, not a recommendation.",
+      "This app is not affiliated with or endorsed by the U.S. Department of Veterans Affairs. It provides no legal or medical advice and no guarantee. Consult an accredited representative and qualified clinicians before relying on any content."
+    ],
+    evidence: ["Not applicable."],
+    legal: ["Not legal advice. Verify all authority independently."],
+    strategy: ["Treat every output as a starting point for verification."],
+    table: { caption: "Limitations summary", headers: ["Area", "Limitation"], rows: [["Method", "Single case; not validated"], ["Calculators", "Illustrative; verify with official table"], ["Deadlines", "Verify with decision notice and representative"], ["Storage", "Browser storage is not secure medical record storage"], ["Affiliation", "Not VA, not affiliated"]] },
+    checklist: ["Limitations read and understood"],
+    cites: ["part3", "part4"],
+  },
+];
+const ecfr = (s) => `https://www.ecfr.gov/current/title-38/section-${s}`;
+const form = (f) => `https://www.va.gov/find-forms/about-form-${f}/`;
+const REFERENCES = [
+  { id: "part3", kind: "regulation", cite: "38 CFR Part 3", title: "Adjudication", url: "https://www.ecfr.gov/current/title-38/chapter-I/part-3", summary: "Pension, compensation, and dependency and indemnity compensation rules, including service connection, effective dates and review lanes." },
+  { id: "part4", kind: "regulation", cite: "38 CFR Part 4", title: "Schedule for Rating Disabilities", url: "https://www.ecfr.gov/current/title-38/chapter-I/part-4", summary: "The rating schedule: general policy, combined ratings, bilateral factor and body-system diagnostic codes." },
+  { id: "3.102", kind: "regulation", cite: "38 CFR 3.102", title: "Reasonable doubt", url: ecfr("3.102"), summary: "When there is an approximate balance of positive and negative evidence on a material issue, reasonable doubt is resolved in the claimant's favor. Doubt must be reasonable, not pure speculation or remote possibility." },
+  { id: "3.104", kind: "regulation", cite: "38 CFR 3.104(c)", title: "Binding favorable findings", url: ecfr("3.104"), summary: "A finding favorable to the claimant is binding on later VA adjudicators unless rebutted by evidence identifying clear and unmistakable error in that finding." },
+  { id: "3.159", kind: "regulation", cite: "38 CFR 3.159", title: "Duty to assist", url: ecfr("3.159"), summary: "VA's duties to notify and assist, including obtaining relevant records and providing examinations or opinions when the regulatory criteria are met." },
+  { id: "3.303", kind: "regulation", cite: "38 CFR 3.303", title: "Principles relating to service connection", url: ecfr("3.303"), summary: "Service connection for disability resulting from disease or injury incurred in or aggravated by service; chronicity and continuity concepts." },
+  { id: "3.304f", kind: "regulation", cite: "38 CFR 3.304(f)", title: "Posttraumatic stress disorder", url: ecfr("3.304"), summary: "Specific evidentiary requirements for PTSD service connection, including stressor corroboration rules. It applies to PTSD, not to every psychiatric diagnosis." },
+  { id: "3.310", kind: "regulation", cite: "38 CFR 3.310", title: "Secondary service connection", url: ecfr("3.310"), summary: "Disability proximately due to, or the result of, a service-connected disease or injury, and aggravation of a non-service-connected disability by a service-connected one." },
+  { id: "3.400", kind: "regulation", cite: "38 CFR 3.400", title: "General effective dates", url: ecfr("3.400"), summary: "Effective-date rules, generally the later of the date of receipt of the claim or the date entitlement arose, with specific exceptions." },
+  { id: "3.2500", kind: "regulation", cite: "38 CFR 3.2500", title: "Review of decisions", url: ecfr("3.2500"), summary: "Modernized review system lanes, concurrent-election limits on the same issue, and continuous pursuit for effective-date purposes." },
+  { id: "3.2501", kind: "regulation", cite: "38 CFR 3.2501", title: "Supplemental claims", url: ecfr("3.2501"), summary: "Readjudication requires new and relevant evidence." },
+  { id: "3.2601", kind: "regulation", cite: "38 CFR 3.2601", title: "Higher-level review", url: ecfr("3.2601"), summary: "De novo review by a higher-level adjudicator on the same evidence; no new evidence; not available for a prior higher-level review decision on the same issue." },
+  { id: "4.14", kind: "regulation", cite: "38 CFR 4.14", title: "Avoidance of pyramiding", url: ecfr("4.14"), summary: "The same disability or the same manifestation may not be evaluated under different diagnoses." },
+  { id: "4.25", kind: "regulation", cite: "38 CFR 4.25", title: "Combined ratings table", url: ecfr("4.25"), summary: "Disabilities are combined in order of severity using the combined ratings table, then converted to the nearest degree divisible by 10." },
+  { id: "4.26", kind: "regulation", cite: "38 CFR 4.26", title: "Bilateral factor", url: ecfr("4.26"), summary: "For compensable disabilities affecting both arms, both legs, or paired skeletal muscles, 10% of the combined value is added before combining with other ratings; the more favorable result is used." },
+  { id: "4.126", kind: "regulation", cite: "38 CFR 4.126", title: "Evaluation of mental disorders", url: ecfr("4.126"), summary: "Evaluations are based on all evidence of symptoms affecting occupational and social impairment, not solely on an examiner's assessment at one point in time." },
+  { id: "4.130", kind: "regulation", cite: "38 CFR 4.130", title: "Schedule of ratings — mental disorders", url: ecfr("4.130"), summary: "The general rating formula for mental disorders, including anxiety-type disorders such as specific phobia." },
+  { id: "4.124a", kind: "regulation", cite: "38 CFR 4.124a", title: "Schedule of ratings — neurological conditions", url: ecfr("4.124a"), summary: "Neurological diagnostic codes, including the code for migraine headaches based on prostrating attack frequency and economic inadaptability." },
+  { id: "va-disability", kind: "va", cite: "VA.gov", title: "VA disability compensation", url: "https://www.va.gov/disability/", summary: "Official overview of eligibility, how to file and evidence." },
+  { id: "va-reviews", kind: "va", cite: "VA.gov", title: "Decision reviews and appeals", url: "https://www.va.gov/decision-reviews/", summary: "Official description of supplemental claims, higher-level review and Board appeals." },
+  { id: "va-ratings", kind: "va", cite: "VA.gov", title: "About disability ratings", url: "https://www.va.gov/disability/about-disability-ratings/", summary: "Official explanation of how VA combines ratings." },
+  { id: "f526", kind: "form", cite: "VA Form 21-526EZ", title: "Application for Disability Compensation", url: form("21-526ez"), summary: "Initial and new claims for disability compensation." },
+  { id: "f0966", kind: "form", cite: "VA Form 21-0966", title: "Intent to File", url: form("21-0966"), summary: "Notice of intent to file that can protect a potential effective date while evidence is gathered." },
+  { id: "f10210", kind: "form", cite: "VA Form 21-10210", title: "Lay/Witness Statement", url: form("21-10210"), summary: "Statement from the claimant or a witness about observed facts." },
+  { id: "f4138", kind: "form", cite: "VA Form 21-4138", title: "Statement in Support of Claim", url: form("21-4138"), summary: "General written statement supporting a claim." },
+  { id: "f0781", kind: "form", cite: "VA Form 21-0781", title: "Statement in Support of Claimed Mental Health Disorder(s) Due to an In-Service Traumatic Event(s)", url: form("21-0781"), summary: "Information about in-service traumatic events for mental health claims." },
+  { id: "f0995", kind: "form", cite: "VA Form 20-0995", title: "Decision Review Request: Supplemental Claim", url: form("20-0995"), summary: "Supplemental claim with new and relevant evidence." },
+  { id: "f0996", kind: "form", cite: "VA Form 20-0996", title: "Decision Review Request: Higher-Level Review", url: form("20-0996"), summary: "Higher-level review on the existing record." },
+  { id: "f10182", kind: "form", cite: "VA Form 10182", title: "Decision Review Request: Board Appeal (Notice of Disagreement)", url: form("10182"), summary: "Appeal to the Board of Veterans' Appeals." },
+  { id: "f10206", kind: "form", cite: "VA Form 20-10206", title: "Freedom of Information Act (FOIA) or Privacy Act (PA) Request", url: form("20-10206"), summary: "Request your own records, such as the claims file." },
+];
+const refById = (id) => REFERENCES.find((r) => r.id === id);
+
+const GLOSSARY = [
+  { term: "Service connection", def: "A finding that a disability resulted from disease or injury incurred in or aggravated by service, or is secondary to a service-connected disability. It is separate from the rating and the effective date." },
+  { term: "Rating (evaluation)", def: "The percentage assigned under Part 4 diagnostic criteria reflecting average impairment in earning capacity." },
+  { term: "Effective date", def: "The date from which an award is effective, governed by 38 CFR 3.400 and related rules. Payment generally begins the first day of the following month." },
+  { term: "Nexus", def: "The link between a current disability and service (or a service-connected disability), usually established by competent medical opinion." },
+  { term: "Benefit of the doubt", def: "When positive and negative evidence are in approximate balance on a material issue, doubt is resolved for the claimant (38 CFR 3.102). It does not cover speculation." },
+  { term: "Competent lay evidence", def: "Testimony about facts a person can observe through the senses — symptoms, events, frequency — rather than medical diagnosis of complex conditions." },
+  { term: "DBQ", def: "Disability Benefits Questionnaire, a standardized examination form completed by a clinician." },
+  { term: "C&P examination", def: "Compensation and Pension examination requested by VA to gather medical evidence." },
+  { term: "Pyramiding", def: "Evaluating the same disability or manifestation under more than one diagnosis, prohibited by 38 CFR 4.14." },
+  { term: "Bilateral factor", def: "An addition of 10% of the combined value of qualifying paired-extremity disabilities under 38 CFR 4.26." },
+  { term: "Continuous pursuit", def: "Filing a timely review request within the applicable period after a decision so the potential effective date may be preserved (38 CFR 3.2500)." },
+  { term: "Favorable finding", def: "A finding in a decision that is favorable to the claimant and generally binding later unless clear and unmistakable error is shown (38 CFR 3.104(c))." },
+  { term: "New and relevant evidence", def: "Evidence not previously part of the record that tends to prove or disprove a matter at issue — the threshold for a supplemental claim." },
+  { term: "Aggravation", def: "An increase in disability attributable to service or to a service-connected condition, subject to the applicable legal rules; secondary aggravation does not require permanent worsening." },
+  { term: "Prostrating attack", def: "Term used in the migraine diagnostic code; documentation of attack frequency and functional effect matters." },
+  { term: "Exhibit index", def: "A numbered list of submitted evidence with source, date, page and the element it supports." },
+  { term: "DMAIC", def: "Define, Measure, Analyze, Improve, Control — a process-improvement cycle adapted here to evidence workflow quality." },
+];
+const CHAPTERS=[...CHAPTERS_A,...CHAPTERS_B];
+const $=id=>document.getElementById(id), app=$("app");
+const esc=x=>String(x??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+const modules=[["home","Command center","Start here and explore your tools."],["library","Research library","21 chapters, searchable and printable."],["ratings","VA rating calculator","Combined ratings and bilateral estimate."],["retro","Retroactive pay","Estimate differences by payment period."],["readiness","Claim readiness","Weighted evidence quality audit."],["appeal","Appeal navigator","Identify available review pathways."],["deadline","Deadline manager","Calculate a one-year anniversary."],["nexus","Nexus audit","Assess medical opinion completeness."],["buddy","Buddy statement audit","Review firsthand testimony."],["exam","C&P discrepancy audit","Compare examination and decision evidence."],["tracker","Claim & evidence tracker","Track nonidentifying labels locally."],["templates","Document center","Copy or print practical templates."],["references","Regulatory library","Official authorities, forms and glossary."]];
+const action=(label,fn)=>'<button class="action" onclick="'+fn+'">'+esc(label)+'</button>';
+const list=a=>'<ul>'+a.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';
+const opts=(a)=>a.map(v=>'<option value="'+esc(v[0])+'">'+esc(v[1])+'</option>').join('');
+const link=(url,label)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>';
+let page="home";
+function go(id){if(!modules.some(x=>x[0]===id))id="home";page=id;location.hash=id;render();}
+window.addEventListener("hashchange",()=>{const n=location.hash.slice(1);if(n!==page){page=modules.some(x=>x[0]===n)?n:"home";render();}});
+function render(){ $("nav").innerHTML=modules.map(x=>'<button class="'+(page===x[0]?"active":"")+'" onclick="go(\''+x[0]+'\')">'+esc(x[1])+'</button>').join(''); ({home,library,ratings,retro,readiness,appeal,deadline,nexus:()=>audit("nexus"),buddy:()=>audit("buddy"),exam,tracker,templates,references}[page]||home)();}
+function home(){app.innerHTML='<h2>Command center</h2><div class="card"><h3>Three distinct battles</h3><p><strong>Service connection:</strong> establish the legally supportable relationship. <strong>Evaluation:</strong> document actual severity and functional impairment. <strong>Effective date:</strong> preserve deadlines and establish when entitlement arose.</p><p>The T.R.E.N.T. framework integrates evidence management, clinical reasoning, regulatory literacy and ethical advocacy.</p></div><div class="tiles">'+modules.slice(1).map(x=>'<button class="tile" onclick="go(\''+x[0]+'\')"><strong>'+esc(x[1])+'</strong><span>'+esc(x[2])+'</span></button>').join('')+'</div>';}
+function library(){app.innerHTML='<h2>Research library</h2><label for="search">Search all 21 chapters</label><input id="search" type="search" placeholder="Search nexus, headaches, effective date…" style="width:100%" oninput="chapterList()"><div id="chapterlist" class="chapterlist"></div><div id="chapter"></div>';chapterList();}
+function chapterList(){let q=$("search").value.toLowerCase();$("chapterlist").innerHTML=CHAPTERS.filter(c=>JSON.stringify(c).toLowerCase().includes(q)).map(c=>'<button class="secondary" onclick="openChapter('+c.n+')"><strong>Chapter '+c.n+' · '+esc(c.title)+'</strong><br><span class="muted">'+esc(c.summary)+'</span></button>').join('')||'<p>No matches.</p>';}
+function openChapter(n){const c=CHAPTERS.find(x=>x.n===n);if(!c)return;let t=c.table?'<h3>'+esc(c.table.caption)+'</h3><div class="tablewrap"><table><thead><tr>'+c.table.headers.map(h=>'<th>'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+c.table.rows.map(r=>'<tr>'+r.map(x=>'<td>'+esc(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>':"";$("chapter").innerHTML='<article class="card"><h2>Chapter '+c.n+' — '+esc(c.title)+'</h2>'+c.body.map(p=>'<p>'+esc(p)+'</p>').join('')+'<h3>Evidence</h3>'+list(c.evidence)+'<h3>Legal requirements</h3>'+list(c.legal)+'<h3>Strategy</h3>'+list(c.strategy)+t+'<h3>Action checklist</h3>'+c.checklist.map(x=>'<label><input type="checkbox"> '+esc(x)+'</label>').join('')+'<h3>Sources to verify</h3>'+list(c.cites.map(x=>REFERENCES.find(r=>r.id===x)?.cite||x))+'<div>'+c.cites.map(x=>{const r=REFERENCES.find(y=>y.id===x);return r?'<p>'+link(r.url,r.cite+' — '+r.title)+'</p>':""}).join('')+'</div>'+action("Print chapter","printChapter()")+'</article>';$("chapter").scrollIntoView({behavior:"smooth"});}
+function printChapter(){document.querySelector("#chapterlist").style.display="none";window.print();document.querySelector("#chapterlist").style.display="";}
+let ratingRows=[{v:50,g:"none"},{v:50,g:"none"}];
+function combine(vals){let a=0;for(const v of vals.filter(v=>v>0).sort((a,b)=>b-a))a=Math.min(100,Math.round(a+(100-a)*v/100));return a}
+function roundTen(a){return Math.min(100,Math.floor((a+5)/10)*10)}
+function calcRating(rows){const raw=combine(rows.map(x=>x.v));const left=rows.some(x=>x.g==="left"&&x.v>0),right=rows.some(x=>x.g==="right"&&x.v>0);let bv=null,withRaw=null;if(left&&right){bv=Math.min(100,Math.round(combine(rows.filter(x=>x.g!=="none").map(x=>x.v))*1.1));withRaw=combine([bv,...rows.filter(x=>x.g==="none").map(x=>x.v)]);}return{raw,bv,withRaw,final:Math.max(roundTen(raw),roundTen(withRaw??0))}}
+function ratings(){app.innerHTML='<h2>VA combined rating calculator</h2><p>Enter actual awarded ratings. Mark only a single, confirmed qualifying paired-extremity group. The simplified bilateral calculation cannot evaluate all possible exclusions or multiple groups.</p><div class="card" id="ratingrows"></div><div id="ratingresult" class="card" aria-live="polite"></div><p>'+link("https://www.va.gov/disability/about-disability-ratings/","Official VA combined ratings table")+' · '+link("https://www.ecfr.gov/current/title-38/section-4.26","38 CFR 4.26 bilateral factor")+'</p>';ratingUI();}
+function ratingUI(){$("ratingrows").innerHTML=ratingRows.map((r,i)=>'<div class="row"><label>Rating '+(i+1)+' <select aria-label="Rating '+(i+1)+'" onchange="ratingRows['+i+'].v=Number(this.value);ratingResult()">'+Array.from({length:11},(_,j)=>'<option '+(r.v===j*10?'selected':'')+' value="'+j*10+'">'+j*10+'%</option>').join('')+'</select></label><label>Paired group <select onchange="ratingRows['+i+'].g=this.value;ratingResult()">'+["none","left","right"].map(g=>'<option '+(r.g===g?"selected":"")+'>'+g+'</option>').join('')+'</select></label><button class="secondary" onclick="ratingRows.splice('+i+',1);ratingUI()">Remove</button></div>').join('')+action("Add rating","ratingRows.push({v:10,g:'none'});ratingUI()")+action("Reset","ratingRows=[{v:50,g:'none'},{v:50,g:'none'}];ratingUI()");ratingResult();}
+function ratingResult(){const r=calcRating(ratingRows);let steps=[],a=0;for(let v of ratingRows.map(x=>x.v).filter(v=>v>0).sort((a,b)=>b-a)){let next=Math.round(a+(100-a)*v/100);steps.push(a+" combined with "+v+" = "+next);a=next;}$("ratingresult").innerHTML='<div class="muted">Illustrative combined rating</div><div class="num">'+r.final+'%</div><p>Without bilateral factor: '+r.raw+' before final rounding.</p>'+(r.bv!==null?'<p>Bilateral group including 10% factor: '+r.bv+'; combined value with group: '+r.withRaw+'. More favorable of these two simplified calculations displayed.</p>':ratingRows.some(x=>x.g!=="none")?'<p class="danger">Bilateral group requires compensable ratings on both qualifying sides.</p>':'')+'<h3>Ordinary combination trace</h3>'+list(steps)+'<p class="muted">Verify using the official combined ratings table. No SMC or TDIU calculation.</p>';}
+let payRows=[{start:"",end:"",old:0,new:0}];function money(v){return Number(v).toLocaleString("en-US",{style:"currency",currency:"USD"})}
+function monthNumber(s){if(!/^\d{4}-(0[1-9]|1[0-2])$/.test(s))return null;let [y,m]=s.split("-").map(Number);return y*12+m-1;}
+function retro(){app.innerHTML='<h2>Retroactive compensation estimate</h2><p>Enter the first and last payable months for each non-overlapping period and the actual old and revised monthly entitlements. Payment generally starts the first day of the month following the effective date. This estimate excludes offsets and adjustments.</p><div id="payrows" class="card"></div><div id="payresult" class="card" aria-live="polite"></div>';payUI();}
+function payUI(){$("payrows").innerHTML=payRows.map((p,i)=>'<div class="card"><strong>Period '+(i+1)+'</strong><div class="row"><label>First payment month <input type="month" value="'+esc(p.start)+'" onchange="payRows['+i+'].start=this.value;payCalc()"></label><label>Last payment month <input type="month" value="'+esc(p.end)+'" onchange="payRows['+i+'].end=this.value;payCalc()"></label></div><div class="row"><label>Old monthly $ <input type="number" min="0" step=".01" value="'+p.old+'" oninput="payRows['+i+'].old=Number(this.value);payCalc()"></label><label>New monthly $ <input type="number" min="0" step=".01" value="'+p.new+'" oninput="payRows['+i+'].new=Number(this.value);payCalc()"></label><button class="secondary" onclick="payRows.splice('+i+',1);payUI()">Remove</button></div></div>').join('')+action("Add period","payRows.push({start:'',end:'',old:0,new:0});payUI()");payCalc();}
+function payCalc(){let ranges=[],total=0,errors=[],lines=[];payRows.forEach((p,i)=>{let s=monthNumber(p.start),e=monthNumber(p.end);if(s===null||e===null||e<s||p.old<0||p.new<0){errors.push("Complete valid dates and amounts for period "+(i+1));return;}if(ranges.some(r=>s<=r[1]&&e>=r[0]))errors.push("Overlapping periods detected.");ranges.push([s,e]);const m=e-s+1,d=Math.round((p.new-p.old)*100)*m/100;total+=d;lines.push("Period "+(i+1)+": "+m+" months × "+money(p.new-p.old)+" = "+money(d));});$("payresult").innerHTML=errors.length?'<p class="danger">'+esc(errors.join(" "))+'</p>'+list(lines):'<div class="muted">Estimated difference</div><div class="num">'+money(total)+'</div>'+list(lines);}
+const readinessItems=[["Current disability documented",10,true],["Qualifying service verified",5,true],["In-service event or qualifying secondary pathway",12,true],["Competent nexus or applicable presumption",18,true],["Longitudinal medical history",10,false],["Lay corroboration",5,false],["Severity and functional impact",15,false],["Competing explanations addressed",5,false],["Examination and statement consistency",5,false],["Correct review procedure and deadline",10,true],["Authentication and submission confirmation",5,false]];
+let readStatus=readinessItems.map(()=>"missing");
+function readiness(){app.innerHTML='<h2>Claim readiness audit</h2><p>Proposed educational checklist, not a prediction of approval. Choose not applicable only after verifying the actual legal requirements of your claim. For an increase or effective-date issue, existing service connection may already establish some elements.</p><div class="card">'+readinessItems.map((p,i)=>'<div class="row"><label style="flex:1">'+esc(p[0])+' ('+p[1]+' pts)'+(p[2]?' · essential if applicable':'')+'</label><select aria-label="'+esc(p[0])+'" onchange="readStatus['+i+']=this.value;readScore()">'+["missing","complete","na"].map(v=>'<option value="'+v+'" '+(v===readStatus[i]?"selected":"")+'>'+({missing:"Missing",complete:"Complete",na:"Not applicable"}[v])+'</option>').join('')+'</select></div>').join('')+'</div><div class="card" id="readresult"></div>'+action("Copy results","copyText($('readresult').innerText)");readScore();}
+function readScore(){let w=0,c=0,gaps=[],hard=[],na=[];readinessItems.forEach((x,i)=>{let s=readStatus[i];if(s==="na"){if(x[2])na.push(x[0]);return;}w+=x[1];if(s==="complete")c+=x[1];else{gaps.push(x[0]);if(x[2])hard.push(x[0]);}});const score=w?Math.round(c/w*100):0;$("readresult").innerHTML='<div class="num">'+score+'/100</div><progress max="100" value="'+score+'"></progress>'+(hard.length?'<p class="danger">Essential gaps: '+esc(hard.join("; "))+'</p>':'')+(na.length?'<p class="danger">Verify essential items marked N/A: '+esc(na.join("; "))+'</p>':'')+'<h3>Outstanding evidence</h3>'+list(gaps)+'<p class="muted">Applicable weight: '+w+'. No score overrides a missing legal requirement.</p>';}
+function appeal(){app.innerHTML='<h2>Appeal navigator</h2><div class="card"><label>Last decision <select id="prior" onchange="review()">'+opts([["initial","Initial VA decision"],["supp","Supplemental Claim"],["hlr","Higher-Level Review"],["board","Board decision"]])+'</select></label><label><input type="checkbox" id="year" checked onchange="review()"> Within one year of notice</label><label><input type="checkbox" id="new" onchange="review()"> New and relevant evidence available</label><label><input type="checkbox" id="judge" onchange="review()"> Prefer Veterans Law Judge</label></div><div id="reviewresult"></div>';review();}
+function review(){const prior=$("prior").value,year=$("year").checked,n=$("new").checked,j=$("judge").checked;const cards=[["Supplemental Claim","20-0995",n?"New evidence may address the disputed finding.":"Identify new and relevant evidence first.",true],["Higher-Level Review","20-0996",n?"New evidence will not be considered.":"Review the existing record for material error.",year&&prior!=="hlr"&&prior!=="board"],["Board Appeal","10182",j?"Veterans Law Judge review requested. ":""+(n?"Consider Evidence Submission or Hearing.":"Consider Direct Review."),year&&prior!=="board"]];$("reviewresult").innerHTML=cards.map(x=>'<div class="card"><h3>'+x[0]+'</h3><strong>'+(x[3]?"Pathway to investigate":"Generally unavailable for selected history")+'</strong><p>'+esc(x[2])+'</p>'+link("https://www.va.gov/forms/"+x[1]+"/","VA Form "+x[1])+'</div>').join('')+(prior==="board"?'<div class="card">Court of Appeals for Veterans Claims: generally 120 days from Board decision mailing. '+link("https://www.uscourts.cavc.gov/","Court website")+'</div>':"")+'<p>Verify lane eligibility, continuous pursuit, exceptions and deadlines. '+(!year?"Outside one year, earlier effective-date protection may be lost. ":"")+link("https://www.va.gov/decision-reviews/","Official review guidance")+'</p>';}
+function deadline(){app.innerHTML='<h2>Deadline manager</h2><p>One-year anniversary planning tool for many decision-review deadlines. Not applicable to every decision or Court appeal. File well ahead of the deadline.</p><div class="card"><label>Decision notice date <input id="decisiondate" type="date" onchange="deadlineCalc()"></label><div id="dateout"></div></div>';}
+function deadlineCalc(){let s=$("decisiondate").value;if(!s)return;let [y,m,d]=s.split("-").map(Number);let next=y+1,day=Math.min(d,new Date(Date.UTC(next,m,0)).getUTCDate());let dt=new Date(Date.UTC(next,m-1,day)),out=dt.toISOString().slice(0,10),wd=dt.getUTCDay();$("dateout").innerHTML='<div class="num" style="font-size:1.8rem">'+out+'</div><p>Calendar anniversary. '+(day!==d?"Leap-day adjustment — verify exact legal deadline. ":"")+(wd===0||wd===6?"Weekend — verify applicable time-computation rules. ":"")+'Check observed federal holidays and the actual decision notice; do not rely on an automatic extension.</p>'+link("https://www.va.gov/decision-reviews/","Official decision review information");}
+const auditItems={nexus:["Qualified clinician and current diagnosis","Relevant service and medical records identified","Accurate chronology and factual premises","Individualized causal mechanism","Causation and aggravation addressed separately where raised","Alternative causes and unfavorable evidence discussed","Relevant literature applied to this individual","Clear opinion responsive to the legal question","Independent clinician review, date and signature"],buddy:["Relationship and opportunity to observe","Before-and-after baseline if known","Approximate onset and dates","Specific personally observed behavior or symptoms","Frequency and duration where known","Functional consequences","Distinguishes observation from secondhand report","Accurate, signed and dated by witness"]};
+let auditStatus={nexus:[],buddy:[]};function audit(kind){app.innerHTML='<h2>'+(kind==="nexus"?"Nexus opinion quality audit":"Buddy statement quality audit")+'</h2><p>Assess completeness, not likelihood of approval. Do not invent details; medical opinions must be independently rendered.</p><div class="card">'+auditItems[kind].map((x,i)=>'<label><input type="checkbox" '+(auditStatus[kind][i]?"checked":"")+' onchange="auditStatus. '+kind+'['+i+']=this.checked;auditResult(\''+kind+'\')"> '+esc(x)+'</label>').join('')+'</div><div class="card" id="auditout"></div>'+action("Copy audit","copyText($('auditout').innerText)");auditResult(kind);}
+function auditResult(k){let done=auditItems[k].filter((x,i)=>auditStatus[k][i]).length;$("auditout").innerHTML='<div class="num">'+done+'/'+auditItems[k].length+'</div><h3>Remaining items</h3>'+list(auditItems[k].filter((x,i)=>!auditStatus[k][i]));}
+function exam(){app.innerHTML='<h2>C&P discrepancy auditor</h2><p>Use anonymous shorthand only, e.g. Exhibit A. Do not enter clinical details or personal information on a shared device.</p><div class="card">'+["Veteran report (reference only)","Exam narrative (reference only)","DBQ findings (reference only)","Rating decision (reference only)","Material discrepancy and requested verification"].map((x,i)=>'<label>'+x+'<textarea id="ex'+i+'" placeholder="Nonidentifying exhibit labels only"></textarea></label>').join('')+action("Copy comparison","copyText(Array.from({length:5},(_,i)=>$('ex'+i).previousSibling?.textContent+': '+$('ex'+i).value).join(String.fromCharCode(10)))")+'</div>';}
+const storageKey="trent-method-anonymous-tracker-v1";let records=[];try{records=JSON.parse(localStorage.getItem(storageKey)||"[]");if(!Array.isArray(records))records=[];}catch(e){records=[];}
+function saveRecords(){try{localStorage.setItem(storageKey,JSON.stringify(records))}catch(e){alert("Local storage unavailable. Export your list before leaving.");}}
+function tracker(){app.innerHTML='<h2>Claim &amp; evidence tracker</h2><p>Use generic labels only, such as Claim A or Exhibit 01. Local storage is not secure record storage. No records are uploaded to a server.</p><div class="card"><label>Anonymous label <input id="label" maxlength="70" placeholder="Exhibit 01"></label><label>Status <select id="status">'+opts([["To collect","To collect"],["Ready","Ready"],["Submitted","Submitted"],["Review","Review"],["Closed","Closed"]])+'</select></label><label>Target date (optional) <input id="target" type="date"></label>'+action("Add item","addRecord()")+'</div><div id="recordlist"></div>'+action("Export JSON","exportRecords()")+action("Clear all local items","if(confirm('Clear all local tracker items?')){records=[];saveRecords();showRecords()}");showRecords();}
+function addRecord(){let l=$("label").value.trim();if(!l)return;records.push({label:l,status:$("status").value,date:$("target").value});saveRecords();$("label").value="";showRecords();}
+function showRecords(){$("recordlist").innerHTML=records.length?'<div class="card tablewrap"><table><thead><tr><th>Label</th><th>Status</th><th>Target</th><th></th></tr></thead><tbody>'+records.map((r,i)=>'<tr><td>'+esc(r.label)+'</td><td><select aria-label="Item status" onchange="records['+i+'].status=this.value;saveRecords()">'+["To collect","Ready","Submitted","Review","Closed"].map(s=>'<option '+(r.status===s?"selected":"")+'>'+s+'</option>').join('')+'</select></td><td>'+esc(r.date)+'</td><td><button class="secondary" onclick="records.splice('+i+',1);saveRecords();showRecords()">Remove</button></td></tr>').join('')+'</tbody></table></div>':'<p>No items yet.</p>';}
+function exportRecords(){const u=URL.createObjectURL(new Blob([JSON.stringify(records,null,2)],{type:"application/json"}));let a=document.createElement("a");a.href=u;a.download="trent-tracker.json";a.click();URL.revokeObjectURL(u);}
+const drafts={ "Lay witness statement":"Relationship and frequency of contact:\nWhat I personally observed before and after the relevant event:\nApproximate dates and specific examples:\nFrequency, duration and functional effects:\nDistinguish firsthand observations from reports by others:\nI certify that this statement is true to the best of my knowledge and recollection.\nSignature / date:","Medical evidence packet cover note":"Dear clinician,\nPlease independently review the attached indexed records and determine whether an opinion is medically supportable. Please address the diagnosis, relevant chronology, competing explanations, and causation or aggravation where appropriate. You are free to disagree with the proposed theory. Please identify records reviewed and provide your own rationale, credentials, signature and date.","Representative status request":"Dear Representative,\nPlease confirm the current status of each issue, receipt of evidence, outstanding examinations or opinions, any deficiencies, applicable deadlines and your recommended next steps. Please distinguish confirmed information from processing estimates.\nThank you.","Higher-Level Review argument outline":"Decision and specific disputed issue:\nFavorable findings already established:\nMaterial factual or legal error:\nEvidence already in the record (date and page):\nApplicable authority:\nRequested correction:\nNo new evidence in this lane.","Decision audit":"Decision notice date:\nIssue:\nOutcome and effective date:\nFavorable findings:\nUnfavorable findings:\nEvidence considered:\nMissing or conflicting evidence:\nAppropriate review lane and deadline:"};
+function templates(){app.innerHTML='<h2>Document center</h2><p>Copy a template into your own private editor. Never submit a blank or fabricated statement.</p><div class="card"><label>Template <select id="draftselect" onchange="draftChange()">'+opts(Object.keys(drafts).map(x=>[x,x]))+'</select></label><textarea id="drafttext" style="min-height:300px" readonly></textarea>'+action("Copy template","copyText($('drafttext').value)")+'</div>';draftChange();}
+function draftChange(){$("drafttext").value=drafts[$("draftselect").value];}
+async function copyText(t){try{await navigator.clipboard.writeText(t);alert("Copied.");}catch(e){let a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();document.execCommand("copy");a.remove();}}
+function references(){app.innerHTML='<h2>Regulatory library</h2><label>Search authorities or glossary <input id="refsearch" type="search" oninput="refList()" style="width:100%"></label><div id="refs"></div>';refList();}
+function refList(){let q=$("refsearch").value.toLowerCase();$("refs").innerHTML=REFERENCES.filter(r=>JSON.stringify(r).toLowerCase().includes(q)).map(r=>'<div class="card"><strong>'+link(r.url,r.cite+" — "+r.title)+'</strong><p>'+esc(r.summary)+'</p></div>').join('')+'<h3>Glossary</h3>'+GLOSSARY.filter(g=>JSON.stringify(g).toLowerCase().includes(q)).map(g=>'<p><strong>'+esc(g.term)+'</strong> — '+esc(g.def)+'</p>').join('');}
+page=modules.some(x=>x[0]===location.hash.slice(1))?location.hash.slice(1):"home";render();
+</script></body></html>
